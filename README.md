@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/kartikrohra/data-structures/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kartikrohra/data-structures/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0031-next-permutation](https://github.com/kartikrohra/data-structures/tree/master/0031-next-permutation) |
 | [0048-rotate-image](https://github.com/kartikrohra/data-structures/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/kartikrohra/data-structures/tree/main/0053-maximum-subarray/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/kartikrohra/data-structures/tree/master/0073-set-matrix-zeroes) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kartikrohra/data-structures/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0031-next-permutation](https://github.com/kartikrohra/data-structures/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/kartikrohra/data-structures/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/kartikrohra/data-structures/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/kartikrohra/data-structures/tree/master/0283-move-zeroes) |
